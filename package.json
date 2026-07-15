@@ -1,0 +1,10 @@
+{
+  "name": "hello-world-web-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A simple Hello World web app",
+  "scripts": {
+    "start": "npx --yes serve -l 3000",
+    "test": "node test.js"
+  }
+}
